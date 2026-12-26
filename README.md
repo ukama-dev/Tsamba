@@ -1,7 +1,7 @@
 # Tsamba
 
-Tsamba puts your other characters, your friends and the last players from your groups beside the Send Mail page. One
-click addresses the letter.
+Tsamba puts your other characters, your friends and the last players from your dungeon groups beside the Send Mail
+page. One click addresses the letter.
 
 An addon for World of Warcraft Forever. The name is Shona for letter.
 
@@ -25,6 +25,7 @@ appear straight away.
 
 ## Limits
 
+- Group members are noted inside dungeons and raids only, so short groups for changing layers leave no names behind.
 - Only characters of the same faction and ruleset are listed.
 - A Battle.net friend's character appears once you have seen them online in Forever.
 - Scrambled scrolls are recognised by their English name.

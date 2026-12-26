@@ -9,8 +9,8 @@ An addon for World of Warcraft Forever. The name is Shona for letter.
 
 - **Left click** fills in "To:" and puts the cursor into the gold box.
 - **Right click** takes someone off the list, `/tsamba` brings everyone back.
-- **Settings** has one name each for herbs, leather, equipment and scrambled scrolls. The first item you put into a
-  letter then picks the recipient. Leave a kind on "Nobody" and "To:" stays empty. A name you choose yourself always
+- **Settings** has one name each for herbs, ores and stone, leather, equipment and scrambled scrolls. The first item you
+  put into a letter then picks the recipient. Leave a kind on "Nobody" and "To:" stays empty. A name you choose yourself always
   wins.
 - Sending gold fills in the subject "Gold" if there is none.
 - With [Syndicator](https://www.curseforge.com/wow/addons/syndicator) installed, each character shows how many items

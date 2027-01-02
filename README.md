@@ -18,7 +18,7 @@ An addon for World of Warcraft Forever. The name is Shona for letter.
 
 ## Installation
 
-Click the zip in the file list above, download it and unpack it into `World of Warcraft/_forever_/Interface/AddOns`.
+Download the Tsamba zip from the [latest release](https://github.com/ukama-dev/Tsamba/releases/latest) (not "Source code") and unpack it into `World of Warcraft/_forever_/Interface/AddOns`.
 
 Tsamba notes a character when you log in with it, so log in once with each. Characters that Syndicator already knows
 appear straight away.
